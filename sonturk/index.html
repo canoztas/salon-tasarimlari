@@ -8,7 +8,7 @@
 <link rel="icon" href="assets/favicon.png">
 <style>
 :root{
-  /* Seçim sayfası: 40 tasarımın canlı önizlemesi, numarayla; masaüstü ve telefon görünümü arasında geçiş. Sade ve nötr. */
+  /* Seçim sayfası: 50 tasarımın canlı önizlemesi, numarayla; masaüstü ve telefon görünümü arasında geçiş. Sade ve nötr. */
   --bg:#f2f1ee; --ink:#18181a; --mute:#63636a; --card:#fff; --line:#dcdad4; --gold:#a87812;
   --font:"Segoe UI",system-ui,-apple-system,sans-serif;
   color-scheme:light;
@@ -42,7 +42,7 @@ body.phone .view iframe{width:390px;height:760px}
 <body>
 <header>
   <img src="assets/logo-yuvarlak.png" alt="Sontürk Dövüş Kulübü logosu">
-  <div><h1>Sontürk web sitesi için 40 tasarım</h1><p>Kutuya tıklayınca tasarım tam ekran açılır. Beğendiğiniz tasarımın numarasını söylemeniz yeterli; iki tasarımın parçaları da birleştirilebilir.</p></div>
+  <div><h1>Sontürk web sitesi için 50 tasarım</h1><p>Kutuya tıklayınca tasarım tam ekran açılır. Beğendiğiniz tasarımın numarasını söylemeniz yeterli; iki tasarımın parçaları da birleştirilebilir.</p></div>
   <div class="sw" role="group" aria-label="Önizleme görünümü"><button id="bd" aria-pressed="true">Bilgisayar</button><button id="bp" aria-pressed="false">Telefon</button></div>
 </header>
 <main id="m"></main>
@@ -87,7 +87,17 @@ const D=[
  ["37-eski-usul","Eski Usul","New York'un eski boks salonları gibi: çizgili tente, lacivert, kırmızı, krem.",1],
  ["38-plan","Plan","Mimari çizim: mavi zemin, beyaz ızgara, her bölüm ölçülü bir kutu.",1],
  ["39-belgesel","Belgesel","Dövüş belgeseli afişi: siyah beyaz fotoğraf, sinema şeridi, sarı altyazı.",1],
- ["40-dojo","Dojo","Japon dojo siteleri gibi: pirinç kağıdı, mürekkep, kırmızı mühür, sakin boşluk.",1]
+ ["40-dojo","Dojo","Japon dojo siteleri gibi: pirinç kağıdı, mürekkep, kırmızı mühür, sakin boşluk.",1],
+ ["41-terminal","Terminal","Komut satırı: siyah ekran, yeşil yazı, yanıp sönen imleç.",1],
+ ["42-sahne","Sahne","Maç gecesi ringe çıkış: karanlık salon, tepeden vuran spot ışığı.",1],
+ ["43-album","Albüm","Mantar pano: banda yapıştırılmış fotoğraflar, el yazısı notlar.",1],
+ ["44-kemer","Kemer","Şampiyonluk kemeri: açılışta altın plakalı bir kemer.",1],
+ ["45-panel","Panel","Uygulama paneli: solda sabit menü, sağda içerik.",1],
+ ["46-harf","Harf","İsviçre afişi: sayfayı kaplayan tek dev harf, üstünde siyah yazı.",1],
+ ["47-yumusak","Yumuşak","Çocuk ve aile uygulamaları gibi: pastel zemin, kabarık yuvarlak kartlar.",1],
+ ["48-zaman","Zaman","Hikaye çizgisi: salonun yolculuğu tarih tarih, son durak ziyaretçi.",1],
+ ["49-fikstur","Fikstür","Turnuva ağacı: branşlar çeyrek finalde, finalde sen.",1],
+ ["50-baglanti","Bağlantı","Instagram profil bağlantısı gibi: tek sütun, büyük düğmeler, başka hiçbir şey.",1]
 ];
 document.getElementById('m').innerHTML=D.map((d,i)=>`<a class="c" href="${d[0]}.html"><div class="view"><iframe src="${d[0]}.html" loading="lazy" tabindex="-1" title="${d[1]} önizleme"></iframe></div><div class="info"><span class="no">${i+1}</span><h2>${d[1]}${d[3]?'<span class="new">yeni</span>':''}</h2><p>${d[2]}</p></div></a>`).join('');
 function fit(){const ph=document.body.classList.contains('phone'),w=ph?390:1360,h=ph?760:1020;document.querySelectorAll('.view').forEach(v=>{const s=v.clientWidth/w;v.style.setProperty('--s',s);v.style.height=Math.round(h*s)+'px'})}
