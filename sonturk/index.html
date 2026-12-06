@@ -8,7 +8,7 @@
 <link rel="icon" href="assets/favicon.png">
 <style>
 :root{
-  /* Seçim sayfası: 20 tasarımın canlı önizlemesi, numarayla; masaüstü ve telefon görünümü arasında geçiş. Sade ve nötr. */
+  /* Seçim sayfası: 40 tasarımın canlı önizlemesi, numarayla; masaüstü ve telefon görünümü arasında geçiş. Sade ve nötr. */
   --bg:#f2f1ee; --ink:#18181a; --mute:#63636a; --card:#fff; --line:#dcdad4; --gold:#a87812;
   --font:"Segoe UI",system-ui,-apple-system,sans-serif;
   color-scheme:light;
@@ -42,7 +42,7 @@ body.phone .view iframe{width:390px;height:760px}
 <body>
 <header>
   <img src="assets/logo-yuvarlak.png" alt="Sontürk Dövüş Kulübü logosu">
-  <div><h1>Sontürk web sitesi için 20 tasarım</h1><p>Kutuya tıklayınca tasarım tam ekran açılır. Beğendiğiniz tasarımın numarasını söylemeniz yeterli; iki tasarımın parçaları da birleştirilebilir.</p></div>
+  <div><h1>Sontürk web sitesi için 40 tasarım</h1><p>Kutuya tıklayınca tasarım tam ekran açılır. Beğendiğiniz tasarımın numarasını söylemeniz yeterli; iki tasarımın parçaları da birleştirilebilir.</p></div>
   <div class="sw" role="group" aria-label="Önizleme görünümü"><button id="bd" aria-pressed="true">Bilgisayar</button><button id="bp" aria-pressed="false">Telefon</button></div>
 </header>
 <main id="m"></main>
@@ -62,12 +62,32 @@ const D=[
  ["12-program","Program","Haftalık ders çizelgesi en üstte. Haki ve turuncu, net."],
  ["13-celik","Çelik","Yuvarlak ST logosu, çelik grisi ve altın. Takım forması gibi."],
  ["14-mahalle","Mahalle","Google yorumları ve 5,0 puan en üstte. Samimi, yerel."],
- ["15-madalya","Madalya","Beyaz zemin, altın gümüş bronz. Madalya sayısı en üstte.",1],
- ["16-defter","Defter","Çizgili okul defteri, el yazısı başlık. Velilere sıcak ve tanıdık.",1],
- ["17-pano","Pano","Her şey tek ekranda, kutu kutu. Siyah ve altın.",1],
- ["18-kurumsal","Kurumsal","Lacivert, beyaz, ince kırmızı. Federasyon sitesi ciddiyetinde.",1],
- ["19-enerji","Enerji","Turuncudan kırmızıya geçiş, yuvarlak ve canlı. Genç ve hareketli.",1],
- ["20-sporcular","Sporcular","Siyah ve altın. Milli Takıma seçilen ve Türkiye ikincisi olan sporcular önde.",1],
+ ["15-madalya","Madalya","Beyaz zemin, altın gümüş bronz. Madalya sayısı en üstte."],
+ ["16-defter","Defter","Çizgili okul defteri, el yazısı başlık. Velilere sıcak ve tanıdık."],
+ ["17-pano","Pano","Her şey tek ekranda, kutu kutu. Siyah ve altın."],
+ ["18-kurumsal","Kurumsal","Lacivert, beyaz, ince kırmızı. Federasyon sitesi ciddiyetinde."],
+ ["19-enerji","Enerji","Turuncudan kırmızıya geçiş, yuvarlak ve canlı. Genç ve hareketli."],
+ ["20-sporcular","Sporcular","Siyah ve altın. Milli Takıma seçilen ve Türkiye ikincisi olan sporcular önde."],
+ ["21-egik","Eğik","Tayland kamp siteleri gibi: koyu zemin, eğik kesimli düğmeler ve şeritler.",1],
+ ["22-kulup","Kulüp","Londra'daki butik boks kulüpleri gibi: simsiyah, ince dar harfler, tam ekran fotoğraf.",1],
+ ["23-manset","Manşet","New York Muay Thai salonları gibi: fotoğrafın üstünde ekranı dolduran teknik adları.",1],
+ ["24-iki-kapi","İki Kapı","Amerikan dövüş okulları gibi: açılışta iki büyük kapı, ziyaretçi kendine uyanı seçer.",1],
+ ["25-ilk-ders","İlk Ders","Yeni başlayanı korkutmayan siteler gibi: ilk derste ne olacağı adım adım.",1],
+ ["26-cizelge","Çizelge","Tayland kamplarının ders tablosu gibi: haftalık çizelge en üstte, bugün işaretli.",1],
+ ["27-kadro","Kadro","Büyük MMA takımlarının siteleri gibi: açılışta isimler, maç kartı düzeninde.",1],
+ ["28-sokak","Sokak","Butik boks stüdyoları gibi: sokak modası havası, kayan yazı, yamuk etiketler.",1],
+ ["29-kapak","Kapak","Dövüş dergisi kapağı: dev isim, kapak fotoğrafı, yanlarda kapak başlıkları.",1],
+ ["30-yol","Yol","Mahalle salonu siteleri gibi: harita ve adres en üstte, kapıya kadar tarif.",1],
+ ["31-rakam","Rakam","Büyük zincir salonların siteleri gibi: açılışta dört dev rakam.",1],
+ ["32-bilet","Bilet","Maç gecesi bileti: açılış delikli kenarlı bir giriş bileti.",1],
+ ["33-cam","Cam","Yeni nesil stüdyo siteleri gibi: arkada sabit fotoğraf, önde buzlu cam paneller.",1],
+ ["34-tek-renk","Tek Renk","Lüks zincir stüdyolar gibi: sayfa tek renge boyalı, fotoğraflar o renkle basılmış.",1],
+ ["35-perde","Perde","Kampanya siteleri gibi: her kaydırmada ekranı dolduran yeni bir perde.",1],
+ ["36-sohbet","Sohbet","Mesajlaşma ekranı: sayfa salonla yapılan bir yazışma gibi akar.",1],
+ ["37-eski-usul","Eski Usul","New York'un eski boks salonları gibi: çizgili tente, lacivert, kırmızı, krem.",1],
+ ["38-plan","Plan","Mimari çizim: mavi zemin, beyaz ızgara, her bölüm ölçülü bir kutu.",1],
+ ["39-belgesel","Belgesel","Dövüş belgeseli afişi: siyah beyaz fotoğraf, sinema şeridi, sarı altyazı.",1],
+ ["40-dojo","Dojo","Japon dojo siteleri gibi: pirinç kağıdı, mürekkep, kırmızı mühür, sakin boşluk.",1]
 ];
 document.getElementById('m').innerHTML=D.map((d,i)=>`<a class="c" href="${d[0]}.html"><div class="view"><iframe src="${d[0]}.html" loading="lazy" tabindex="-1" title="${d[1]} önizleme"></iframe></div><div class="info"><span class="no">${i+1}</span><h2>${d[1]}${d[3]?'<span class="new">yeni</span>':''}</h2><p>${d[2]}</p></div></a>`).join('');
 function fit(){const ph=document.body.classList.contains('phone'),w=ph?390:1360,h=ph?760:1020;document.querySelectorAll('.view').forEach(v=>{const s=v.clientWidth/w;v.style.setProperty('--s',s);v.style.height=Math.round(h*s)+'px'})}
