@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cio Fight Academy · Seçilen iki tasarım</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.png">
+<style>
+:root{
+  /* Seçim sayfası: 50 tasarımın canlı önizlemesi, numarayla; masaüstü ve telefon görünümü arasında geçiş. Sade ve nötr. */
+  --bg:#f2f1ee; --ink:#18181a; --mute:#63636a; --card:#fff; --line:#dcdad4; --acc:#b3161b;
+  --font:"Segoe UI",system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--font)}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+header{max-width:1280px;margin:0 auto;padding:28px 20px 16px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+header img{width:72px;height:72px;border-radius:50%}
+header>div{flex:1;min-width:260px}
+h1{font-size:clamp(22px,3vw,34px);line-height:1.15}
+header p{color:var(--mute);max-width:70ch}
+.sw{flex:none;min-width:0;display:flex;border:1px solid var(--ink);border-radius:10px;overflow:hidden}
+.sw button{font:700 15px var(--font);padding:10px 18px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.sw button[aria-pressed="true"]{background:var(--ink);color:#fff}
+main{max-width:1280px;margin:0 auto;padding:10px 20px 50px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:22px}
+body.phone main{grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.c:hover{border-color:var(--ink)}
+.view{position:relative;height:300px;overflow:hidden;background:#ddd;border-bottom:1px solid var(--line)}
+.view iframe{position:absolute;left:0;top:0;width:1360px;height:1020px;border:0;transform:scale(var(--s,.3));transform-origin:0 0;pointer-events:none}
+body.phone .view iframe{width:390px;height:760px}
+.info{padding:14px 18px 18px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:baseline}
+.no{font-size:32px;font-weight:800;color:var(--acc);line-height:1;grid-row:span 2;font-variant-numeric:tabular-nums}
+.info h2{font-size:19px}
+.info p{color:var(--mute);font-size:15px}
+.sec{max-width:1280px;margin:0 auto;padding:6px 20px 26px}
+.sec h2,.alt{font-size:22px}
+.sec>p{color:var(--mute);margin-bottom:14px;max-width:70ch}
+.sec .c{border:2px solid var(--acc)}
+.sec .iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:22px;max-width:1100px}
+.sec .no{font-size:15px;letter-spacing:.08em;text-transform:uppercase;grid-row:auto;grid-column:1/-1}
+.sec .info{grid-template-columns:1fr}
+.alt{max-width:1280px;margin:0 auto;padding:18px 20px 6px}
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/logo.png" alt="Cio Fight Academy logosu">
+  <div><h1>Cio Fight Academy · seçilen iki tasarım</h1><p>Kutuya tıklayınca tasarım tam ekran açılır. İkisinde de gönderdiğiniz fotoğrafların hepsi var; hangisiyle devam edeceğimizi söylemeniz yeterli.</p></div>
+  <div class="sw" role="group" aria-label="Önizleme görünümü"><button id="bd" aria-pressed="true">Bilgisayar</button><button id="bp" aria-pressed="false">Telefon</button></div>
+</header>
+<section class="sec" aria-label="Seçilen tasarımlar">
+<div class="iki">
+  <a class="c" href="secilen.html"><div class="view"><iframe src="secilen.html" tabindex="-1" title="Seçilen tasarım önizleme"></iframe></div><div class="info"><span class="no">Seçilen · 11 Köşe</span><h2>Kırmızı köşe, mavi köşe</h2><p>Yeni: kariyer şeridi, Tayland kampı, öğrenci başarıları, 10 fotoğraflık galeri.</p></div></a>
+  <a class="c" href="secilen-gece.html"><div class="view"><iframe src="secilen-gece.html" tabindex="-1" title="Gece tasarımı önizleme"></iframe></div><div class="info"><span class="no">Seçilen · 2 Gece</span><h2>Kırmızı ve siyah</h2><p>Aynı yeni bölümler ve fotoğraflar, siyah zemin ve kırmızı ile.</p></div></a>
+</div>
+</section>
+<script>
+function fit(){const ph=document.body.classList.contains('phone'),w=ph?390:1360,h=ph?760:1020;document.querySelectorAll('.view').forEach(v=>{const s=v.clientWidth/w;v.style.setProperty('--s',s);v.style.height=Math.round(h*s)+'px'})}
+function mode(ph){document.body.classList.toggle('phone',ph);bd.setAttribute('aria-pressed',!ph);bp.setAttribute('aria-pressed',ph);fit()}
+bd.onclick=()=>mode(false);bp.onclick=()=>mode(true);
+fit();addEventListener('resize',fit);
+</script>
+</body>
+</html>
