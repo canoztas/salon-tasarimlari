@@ -36,6 +36,13 @@ body.phone .view iframe{width:390px;height:760px}
 .no{font-size:32px;font-weight:800;color:var(--acc);line-height:1;grid-row:span 2;font-variant-numeric:tabular-nums}
 .info h2{font-size:19px}
 .info p{color:var(--mute);font-size:15px}
+.sec{max-width:1280px;margin:0 auto;padding:6px 20px 26px}
+.sec h2,.alt{font-size:22px}
+.sec>p{color:var(--mute);margin-bottom:14px;max-width:70ch}
+.sec .c{border:2px solid var(--acc);max-width:640px}
+.sec .no{font-size:15px;letter-spacing:.08em;text-transform:uppercase;grid-row:auto;grid-column:1/-1}
+.sec .info{grid-template-columns:1fr}
+.alt{max-width:1280px;margin:0 auto;padding:18px 20px 6px}
 </style>
 </head>
 <body>
@@ -44,6 +51,12 @@ body.phone .view iframe{width:390px;height:760px}
   <div><h1>Cio Fight Academy web sitesi için 50 tasarım</h1><p>Kutuya tıklayınca tasarım tam ekran açılır. Beğendiğiniz tasarımın numarasını söylemeniz yeterli; iki tasarımın parçaları da birleştirilebilir.</p></div>
   <div class="sw" role="group" aria-label="Önizleme görünümü"><button id="bd" aria-pressed="true">Bilgisayar</button><button id="bp" aria-pressed="false">Telefon</button></div>
 </header>
+<section class="sec" aria-labelledby="sh">
+  <h2 id="sh">Seçilen tasarım</h2>
+  <p>Beğendiğiniz 11 numaralı "Köşe" tasarımının geliştirilmiş hali. Gönderdiğiniz fotoğraflar eklendi; üzerinde çalışmaya buradan devam ediyoruz.</p>
+  <a class="c" href="secilen.html"><div class="view"><iframe src="secilen.html" tabindex="-1" title="Seçilen tasarım önizleme"></iframe></div><div class="info"><span class="no">Seçilen · 11 Köşe</span><h2>Kırmızı köşe, mavi köşe</h2><p>Yeni: kariyer şeridi, Tayland kampı, öğrenci başarıları, 10 fotoğraflık galeri.</p></div></a>
+</section>
+<h2 class="alt">Tüm taslaklar</h2>
 <main id="m"></main>
 <script>
 const D=[
